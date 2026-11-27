@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informações sobre o Second Brain Backup: integração pessoal para guardar backups criptografados no Google Drive da proprietária.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+  <title>Second Brain Backup — Apresentação</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Second Brain Backup — apresentação">
+        <img src="favicon.svg" width="40" height="40" alt="">
+        <span>SECOND BRAIN <span class="brand-detail">BACKUP</span></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Apresentação</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">PESSOAL · LOCAL · SOB SEU CONTROLE</p>
+          <h1 id="titulo">Seu Second Brain.<br>Uma cópia para recuperar.</h1>
+          <p class="lead">O Second Brain Backup é a integração de backup de um aplicativo pessoal executado localmente. Sua finalidade exclusiva no Google Drive é guardar e recuperar cópias criptografadas na conta privada da proprietária.</p>
+          <a class="button" href="privacidade.html">Conhecer a política de privacidade <span aria-hidden="true">↗</span></a>
+        </div>
+        <aside class="flow-card" aria-labelledby="fluxo">
+          <p class="eyebrow" id="fluxo">COMO A CÓPIA É PREPARADA</p>
+          <ol class="flow-list">
+            <li><span class="step-number" aria-hidden="true">01</span><div><strong>Aplicativo local</strong><p>A cópia é preparada no computador da proprietária.</p></div></li>
+            <li><span class="step-number" aria-hidden="true">02</span><div><strong>Criptografia com restic</strong><p>O conteúdo do backup é criptografado antes da transmissão.</p></div></li>
+            <li><span class="step-number" aria-hidden="true">03</span><div><strong>Transporte com rclone</strong><p>Os objetos do repositório são enviados à conta Google Drive autorizada.</p></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+    <div class="container content-wrap">
+      <p class="notice"><strong>Integração em preparação.</strong> A publicação destas informações não ativa o backup. O envio depende de autorização OAuth e de ativação local pela proprietária.</p>
+      <section class="section" aria-labelledby="proposito">
+        <p class="eyebrow">PROPÓSITO E ACESSO</p>
+        <h2 id="proposito">Uma integração dedicada ao backup pessoal</h2>
+        <div class="cards">
+          <article class="card"><span class="card-label">01 / FINALIDADE</span><h3>Uso pessoal e local</h3><p>O Second Brain não é oferecido como serviço público. O aplicativo permanece no computador; o Google Drive é apenas o destino externo das cópias autorizadas.</p></article>
+          <article class="card"><span class="card-label">02 / PERMISSÃO</span><h3>Acesso limitado</h3><p>A integração solicita exclusivamente <code>drive.file</code>, para os arquivos autorizados para esse cliente, principalmente os que ele próprio cria para o backup. Não solicita leitura geral do Drive, Gmail ou Google Fotos.</p></article>
+          <article class="card"><span class="card-label">03 / DESTINO</span><h3>Conta privada</h3><p>Os backups ficam na conta Google Drive da proprietária. O aplicativo não comercializa os dados nem os compartilha com outras pessoas ou com serviços de publicidade.</p></article>
+        </div>
+      </section>
+      <section class="section split-section" aria-labelledby="controle">
+        <div><p class="eyebrow">CONTROLE DA PROPRIETÁRIA</p><h2 id="controle">Autorizar, revogar e excluir</h2></div>
+        <div class="prose">
+          <p>A autorização pode ser revogada a qualquer momento nas conexões de terceiros da Conta do Google. A revogação interrompe o acesso autorizado, mas não apaga os backups já armazenados.</p>
+          <p>A exclusão das cópias externas é uma ação separada: exige interromper os envios, conferir o repositório correto e confirmar a exclusão no Drive. A política explica os cuidados para preservar a possibilidade de recuperação.</p>
+          <p><a href="privacidade.html#revogacao">Como revogar o acesso</a> <span class="link-divider" aria-hidden="true">/</span> <a href="privacidade.html#exclusao">Como excluir os backups</a></p>
+        </div>
+      </section>
+      <section class="closing-panel" aria-labelledby="recuperacao">
+        <h2 id="recuperacao">Recuperação exige mais que o envio</h2>
+        <p>A implementação prevê leitura e restauração da cópia externa para verificá-la. A recuperação em outro computador depende do acesso à conta, do material independente de recuperação e de uma cópia íntegra. Criptografia não elimina todos os riscos de perda ou acesso indevido.</p>
+        <p>Detalhes sobre dados, armazenamento, retenção e provedores estão na <a href="privacidade.html">política de privacidade</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>Second Brain Backup <span aria-hidden="true">·</span> Uso pessoal</p><a href="privacidade.html">Política de privacidade</a></div></footer>
+</body>
+</html>
